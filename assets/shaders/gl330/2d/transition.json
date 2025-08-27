@@ -1,0 +1,31 @@
+{
+    "name": "Backbuffer",
+    "sources": [
+        {
+            "type": "vertex",
+            "src": "quad.vert"
+        },
+        {
+            "type": "fragment",
+            "src": "2d/transition.frag"
+        }
+    ],
+    "uniforms": [
+        {
+            "name": "u_ease",
+            "type": "float"
+        },
+        {
+            "name": "u_cutoff",
+            "type": "float"
+        },
+        {
+            "name": "u_resolution",
+            "type": "vec2"
+        },
+        {
+            "name": "u_texture",
+            "type": "sampler2D"
+        }
+    ]
+}

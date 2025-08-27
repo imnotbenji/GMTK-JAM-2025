@@ -1,0 +1,23 @@
+{
+    "name": "Sprite",
+    "sources": [
+        {
+            "type": "vertex",
+            "src": "2d/sprite.vert"
+        },
+        {
+            "type": "fragment",
+            "src": "2d/sprite.frag"
+        }
+    ],
+    "uniforms": [
+        {
+            "name": "u_matrix",
+            "type": "mat4"
+        },
+        {
+            "name": "u_texture",
+            "type": "sampler2D"
+        }
+    ]
+}

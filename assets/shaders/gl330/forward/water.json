@@ -1,0 +1,95 @@
+{
+    "name": "Water",
+    "sources": [
+        {
+            "type": "vertex",
+            "src": "quad.vert"
+        },
+        {
+            "type": "fragment",
+            "src": "forward/water.frag"
+        }
+    ],
+    "uniforms": [
+        {
+            "name": "u_inv_projection",
+            "type": "mat4"
+        },
+        {
+            "name": "u_inv_view",
+            "type": "mat4"
+        },
+        {
+            "name": "u_time",
+            "type": "float"
+        },
+        {
+            "name": "u_min_depth",
+            "type": "float"
+        },
+        {
+            "name": "u_max_depth",
+            "type": "float"
+        },
+        {
+            "name": "u_water_height",
+            "type": "float"
+        },
+        {
+            "name": "u_distortion_scale",
+            "type": "float"
+        },
+        {
+            "name": "u_distortion_speed",
+            "type": "float"
+        },
+        {
+            "name": "u_distortion_strength",
+            "type": "float"
+        },
+        {
+            "name": "u_specular_pow",
+            "type": "float"
+        },
+        {
+            "name": "u_highlight_pow",
+            "type": "float"
+        },
+        {
+            "name": "u_highlight_scale",
+            "type": "float"
+        },
+        {
+            "name": "u_specular_intensity",
+            "type": "float"
+        },
+        {
+            "name": "u_resolution",
+            "type": "vec2"
+        },
+        {
+            "name": "u_shore_color",
+            "type": "vec3"
+        },
+        {
+            "name": "u_deep_color",
+            "type": "vec3"
+        },
+        {
+            "name": "u_base_color",
+            "type": "vec3"
+        },
+        {
+            "name": "u_ambient_color",
+            "type": "vec3"
+        },
+        {
+            "name": "u_camera_position",
+            "type": "vec3"
+        },
+        {
+            "name": "u_depth_buffer",
+            "type": "sampler2D"
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+{
+    "name": "Damage",
+    "sources": [
+        {
+            "type": "vertex",
+            "src": "geometry.vert",
+            "defines": [
+                {
+                    "name": "INSTANCED",
+                    "value": true
+                }
+            ]
+        },
+        {
+            "type": "fragment",
+            "src": "forward/damage.frag"
+        }
+    ],
+    "uniforms": [
+        {
+            "name": "u_atlas_size",
+            "type": "vec2"
+        },
+        {
+            "name": "u_atlas_rect",
+            "type": "vec4"
+        },
+        {
+            "name": "u_view",
+            "type": "mat4"
+        },
+        {
+            "name": "u_projection",
+            "type": "mat4"
+        },
+        {
+            "name": "u_texture",
+            "type": "sampler2D"
+        }
+    ]
+}

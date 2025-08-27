@@ -1,0 +1,77 @@
+{
+    "name": "Lighting",
+    "sources": [
+        {
+            "type": "vertex",
+            "src": "quad.vert"
+        },
+        {
+            "type": "fragment",
+            "src": "deferred/lighting.frag",
+            "defines": [
+                {
+                    "name": "HAS_LIGHTING",
+                    "value": true
+                },
+                {
+                    "name": "HAS_SHADOWS",
+                    "value": true
+                },
+                {
+                    "name": "SHADOWMAP_PER_ROW",
+                    "value": 1
+                },
+                {
+                    "name": "SHADOWMAP_TEXTURE_SIZE",
+                    "value": 1024
+                }
+            ]
+        }
+    ],
+    "uniforms": [
+        {
+            "name": "u_inv_projection",
+            "type": "mat4"
+        },
+        {
+            "name": "u_inv_view",
+            "type": "mat4"
+        },
+        {
+            "name": "u_light_color",
+            "type": "vec3"
+        },
+        {
+            "name": "u_light_direction",
+            "type": "vec3"  
+        },
+        {
+            "name": "u_ambient_color",
+            "type": "vec3"
+        },
+        {
+            "name": "u_camera_position",
+            "type": "vec3"
+        },
+        {
+            "name": "u_normal_buffer",
+            "type": "sampler2D"
+        },
+        {
+            "name": "u_albedo_buffer",
+            "type": "sampler2D"
+        },
+        {
+            "name": "u_depth_buffer",
+            "type": "sampler2D"
+        },
+        {
+            "name": "u_shadows",
+            "type": "mat4"
+        },
+        {
+            "name": "u_shadows_buffer",
+            "type": "sampler2D"
+        }
+    ]
+}

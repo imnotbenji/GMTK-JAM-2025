@@ -1,0 +1,23 @@
+{
+    "name": "Text",
+    "sources": [
+        {
+            "type": "vertex",
+            "src": "2d/text.vert"
+        },
+        {
+            "type": "fragment",
+            "src": "2d/text.frag"
+        }
+    ],
+    "uniforms": [
+        {
+            "name": "u_matrix",
+            "type": "mat4"
+        },
+        {
+            "name": "u_texture",
+            "type": "sampler2D"
+        }
+    ]
+}

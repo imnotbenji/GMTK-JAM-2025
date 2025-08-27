@@ -1,0 +1,19 @@
+{
+    "name": "Backbuffer",
+    "sources": [
+        {
+            "type": "vertex",
+            "src": "quad.vert"
+        },
+        {
+            "type": "fragment",
+            "src": "backbuffer.frag"
+        }
+    ],
+    "uniforms": [
+        {
+            "name": "u_texture",
+            "type": "sampler2D"
+        }
+    ]
+}

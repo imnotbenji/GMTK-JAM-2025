@@ -1,0 +1,49 @@
+{
+    "name": "Inventory",
+    "sources": [
+        {
+            "type": "vertex",
+            "src": "geometry.vert",
+            "defines": [
+                {
+                    "name": "INSTANCED",
+                    "value": true
+                }
+            ]
+        },
+        {
+            "type": "fragment",
+            "src": "forward/inventory.frag"
+        }
+    ],
+    "uniforms": [
+        {
+            "name": "u_projection",
+            "type": "mat4"
+        },
+        {
+            "name": "u_view",
+            "type": "mat4"
+        },
+        {
+            "name": "u_light_direction",
+            "type": "vec3"
+        },
+        {
+            "name": "u_metallic",
+            "type": "float"
+        },
+        {
+            "name": "u_roughness",
+            "type": "float"
+        },
+        {
+            "name": "u_albedo",
+            "type": "vec3"
+        },
+        {
+            "name": "u_texture",
+            "type": "sampler2D"
+        }
+    ]
+}

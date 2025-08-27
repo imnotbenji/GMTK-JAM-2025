@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en-us">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>game</title>
+    <style>
+    	html, body {
+            width: 100%;
+            height: 100%;
+    		margin: 0px;
+    		padding: none;
+            outline: none;
+            overflow: hidden;
+    		background: black;
+    	}
+
+        canvas {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <canvas id="canvas" oncontextmenu="event.preventDefault()" aria-label="game" tabindex="1"></canvas>
+    <script type='text/javascript'>
+        var Module = {
+            canvas: (() => {return document.getElementById('canvas');})()
+        };
+        var refocusCanvas = () => document.getElementById("canvas").focus();
+        document.body.addEventListener('click', refocusCanvas, true);
+        if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+            /** TODO: handle mobile unsupported warning */
+        }
+    </script>
+    {{{ SCRIPT }}}
+</body>
+
+</html>
+
